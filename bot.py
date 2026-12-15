@@ -3,7 +3,7 @@ import os, re, random, threading, telebot
 from flask import Flask
 from telebot import types
 
-TOKEN = "9263999766:AAGrfK0fX-aS0wf15gjCAS2i4La4b7aCOw"
+TOKEN = "9263999766:AAGrfk0fx-aSDw7f15gFCAS2i4La4b7aCOw"
 VAQT_SONIYA = 30
 
 bot = telebot.TeleBot(TOKEN)
