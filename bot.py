@@ -188,7 +188,12 @@ def handle_poll_answer(poll_answer):
         send_next_poll(chat_id)
 
 def run_bot():
-    bot.infinity_polling()
+    while True:
+        try:
+            bot.infinity_polling(timeout=60, long_polling_timeout=60, skip_pending=True)
+        except Exception:
+            pass
+
 
 if __name__ == "__main__":
     threading.Thread(target=run_bot).start()
